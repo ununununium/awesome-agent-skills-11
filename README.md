@@ -28,6 +28,7 @@ The dev tooling side of AI agents is well-covered. This list focuses on the gap:
 
 - **[Google Workspace CLI (gws)](https://github.com/googleworkspace/cli)** — One CLI for all of Google Workspace: Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin. 40+ agent skills included, dynamically built from Google Discovery API. Built explicitly for AI agents doing knowledge work. `[claude-code]` `[gemini-cli]` `[any]` 🌟
 - **[Baserow](https://github.com/baserow/baserow)** — Open-source no-code database + AI agents + automations. GDPR/HIPAA/SOC2 compliant, self-hostable. Build structured data systems and automations for knowledge work — no code. `[any]`
+- **[PIL — Personal Instagram Library](https://github.com/pjpoulose/PIL)** — Turn your Instagram saved posts into a private, AI-searchable knowledge base on your own machine: local SQLite, vision-AI deep read (summaries, key points, how-tos, links, tags), plus a read-only local MCP server for live querying from Claude Code, Cursor, Codex, or Claude Desktop. `[claude-code]` `[cursor]` `[codex]`
 
 ## Documents & Files
 

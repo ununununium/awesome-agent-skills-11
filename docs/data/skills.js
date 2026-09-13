@@ -245,6 +245,18 @@ const SKILLS = [
     actrun: false
   },
   {
+    id: "pil",
+    name: "PIL \u2014 Personal Instagram Library",
+    category: "knowledge-work",
+    tags: ["instagram", "personal-knowledge-base", "sqlite", "vision-ai", "mcp-server", "privacy"],
+    description: "An installable skill that turns a user's Instagram saved posts into a private, AI-searchable knowledge base on their own machine: local SQLite storage, vision-AI deep read (summaries, key points, how-tos, tags), a local static export, and a read-only MCP server for live querying from Claude Code, Cursor, Codex, or Claude Desktop.",
+    repo: "https://github.com/pjpoulose/PIL",
+    stars: null,
+    harnesses: ["claude-code", "cursor", "codex"],
+    highlight: false,
+    actrun: false
+  },
+  {
     id: "gemini-cli",
     name: "Gemini CLI",
     category: "infrastructure",
